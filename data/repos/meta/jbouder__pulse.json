@@ -29,11 +29,11 @@
  ],
  "topics": [],
  "default_branch": "main",
- "total_commits": 43,
+ "total_commits": 44,
  "last_commit": {
-  "sha": "317ab9d",
-  "date": "2026-11-29",
-  "message": "data: collect 2026-11-29"
+  "sha": "e19616f",
+  "date": "2026-11-30",
+  "message": "data: collect 2026-11-30"
  },
  "latest_release": null
 }

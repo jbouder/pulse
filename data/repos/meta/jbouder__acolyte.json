@@ -45,11 +45,11 @@
   "sbom"
  ],
  "default_branch": "main",
- "total_commits": 605,
+ "total_commits": 609,
  "last_commit": {
-  "sha": "d11c6c0",
-  "date": "2026-11-23",
-  "message": "Bump @testing-library/jest-dom from 7.0.1 to 8.0.0 (#231)"
+  "sha": "6315cb0",
+  "date": "2026-11-30",
+  "message": "Bump the minor-and-patch group with 8 updates (#233)"
  },
  "latest_release": {
   "tag": "1.0.0",

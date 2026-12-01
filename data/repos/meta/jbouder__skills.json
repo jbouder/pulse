@@ -9,22 +9,22 @@
   {
    "name": "HTML",
    "color": "#e34c26",
-   "share": 0.458
+   "share": 0.4537
   },
   {
    "name": "JavaScript",
    "color": "#f1e05a",
-   "share": 0.3444
+   "share": 0.3505
   },
   {
    "name": "Python",
    "color": "#3572A5",
-   "share": 0.1514
+   "share": 0.15
   },
   {
    "name": "Shell",
    "color": "#89e051",
-   "share": 0.0457
+   "share": 0.0453
   },
   {
    "name": "CSS",
@@ -34,11 +34,11 @@
  ],
  "topics": [],
  "default_branch": "main",
- "total_commits": 79,
+ "total_commits": 81,
  "last_commit": {
-  "sha": "f860040",
-  "date": "2026-11-28",
-  "message": "feat(pr-review): add reviewer panel, HTML report, and app screenshots (#15)"
+  "sha": "1b7fbee",
+  "date": "2026-11-30",
+  "message": "feat(pr-review): make the light review the default"
  },
  "latest_release": null
 }
