@@ -14,11 +14,11 @@
  ],
  "topics": [],
  "default_branch": "main",
- "total_commits": 11,
+ "total_commits": 13,
  "last_commit": {
-  "sha": "e4ecc99",
-  "date": "2026-09-03",
-  "message": "feat(skills-sync): bootstrap an empty manifest on first run; default add to newSkills=prompt"
+  "sha": "1b255dc",
+  "date": "2026-12-01",
+  "message": "fix(skills-sync): stop reporting Claude Code's synced folder as untracked"
  },
  "latest_release": null
 }

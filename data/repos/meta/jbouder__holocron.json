@@ -24,11 +24,11 @@
  ],
  "topics": [],
  "default_branch": "main",
- "total_commits": 179,
+ "total_commits": 181,
  "last_commit": {
-  "sha": "3259680",
-  "date": "2026-11-14",
-  "message": "feat: take the components from Beskar and make Dark neutral (#120)"
+  "sha": "29bbd66",
+  "date": "2026-12-01",
+  "message": "Bump the minor-and-patch group with 16 updates (#121)"
  },
  "latest_release": null
 }

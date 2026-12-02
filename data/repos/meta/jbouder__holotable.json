@@ -44,11 +44,11 @@
  ],
  "topics": [],
  "default_branch": "main",
- "total_commits": 981,
+ "total_commits": 993,
  "last_commit": {
-  "sha": "82310bb",
-  "date": "2026-11-01",
-  "message": "chore(deps): Bump the minor-and-patch group with 13 updates (#707)"
+  "sha": "a4b9b33",
+  "date": "2026-12-01",
+  "message": "chore(deps-dev): Bump jsdom from 30.1.3 to 31.0.1 (#713)"
  },
  "latest_release": {
   "tag": "v0.4.0",
