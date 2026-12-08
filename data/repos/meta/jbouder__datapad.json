@@ -24,11 +24,11 @@
  ],
  "topics": [],
  "default_branch": "main",
- "total_commits": 594,
+ "total_commits": 598,
  "last_commit": {
-  "sha": "4e3ca25",
-  "date": "2026-12-01",
-  "message": "chore(deps): Bump the minor-and-patch group with 34 updates (#395)"
+  "sha": "4e1ffc2",
+  "date": "2026-12-07",
+  "message": "feat(capture): open the / menu from the capture line's + button (#396)"
  },
  "latest_release": {
   "tag": "v2.1.0",

@@ -45,11 +45,11 @@
   "sbom"
  ],
  "default_branch": "main",
- "total_commits": 609,
+ "total_commits": 613,
  "last_commit": {
-  "sha": "6315cb0",
-  "date": "2026-11-30",
-  "message": "Bump the minor-and-patch group with 8 updates (#233)"
+  "sha": "25bdb6e",
+  "date": "2026-12-07",
+  "message": "Bump the minor-and-patch group across 1 directory with 11 updates (#235)"
  },
  "latest_release": {
   "tag": "1.0.0",
