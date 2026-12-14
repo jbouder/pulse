@@ -24,11 +24,11 @@
  ],
  "topics": [],
  "default_branch": "main",
- "total_commits": 598,
+ "total_commits": 600,
  "last_commit": {
-  "sha": "4e1ffc2",
-  "date": "2026-12-07",
-  "message": "feat(capture): open the / menu from the capture line's + button (#396)"
+  "sha": "e734f07",
+  "date": "2026-12-13",
+  "message": "Capture + button starts a task (#397)"
  },
  "latest_release": {
   "tag": "v2.1.0",
