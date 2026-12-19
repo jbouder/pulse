@@ -9,12 +9,12 @@
   {
    "name": "TypeScript",
    "color": "#3178c6",
-   "share": 0.9883
+   "share": 0.9884
   },
   {
    "name": "CSS",
    "color": "#663399",
-   "share": 0.0107
+   "share": 0.0106
   },
   {
    "name": "HTML",
@@ -24,11 +24,11 @@
  ],
  "topics": [],
  "default_branch": "main",
- "total_commits": 600,
+ "total_commits": 606,
  "last_commit": {
-  "sha": "e734f07",
-  "date": "2026-12-13",
-  "message": "Capture + button starts a task (#397)"
+  "sha": "e6a76fc",
+  "date": "2026-12-18",
+  "message": "feat(people): notes on people, and Edit from the People and Orgs lists (#399)"
  },
  "latest_release": {
   "tag": "v2.1.0",
