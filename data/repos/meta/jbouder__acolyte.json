@@ -45,11 +45,11 @@
   "sbom"
  ],
  "default_branch": "main",
- "total_commits": 615,
+ "total_commits": 623,
  "last_commit": {
-  "sha": "e70fcb9",
-  "date": "2026-12-14",
-  "message": "Bump the minor-and-patch group with 7 updates (#236)"
+  "sha": "b5eea9b",
+  "date": "2026-12-21",
+  "message": "Bump @cloudflare/puppeteer from 2.0.1 to 3.0.0 (#241)"
  },
  "latest_release": {
   "tag": "1.0.0",
