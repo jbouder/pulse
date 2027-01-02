@@ -24,11 +24,11 @@
  ],
  "topics": [],
  "default_branch": "main",
- "total_commits": 606,
+ "total_commits": 624,
  "last_commit": {
-  "sha": "e6a76fc",
-  "date": "2026-12-18",
-  "message": "feat(people): notes on people, and Edit from the People and Orgs lists (#399)"
+  "sha": "98ef7f7",
+  "date": "2027-01-01",
+  "message": "chore(deps-dev): Bump @cloudflare/vite-plugin from 1.70.2 to 2.2.3 (#404)"
  },
  "latest_release": {
   "tag": "v2.1.0",
